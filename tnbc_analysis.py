@@ -18,7 +18,7 @@ import pandas as pd
 from scipy.stats import mannwhitneyu
 
 # ----------------------------- CONFIG ---------------------------------
-EXPRESSION_FILE = "data/expression.tsv"   # genes in rows (symbols), samples in columns
+EXPRESSION_FILE = "data/expression.gz"   # genes in rows (symbols), samples in columns
 CLINICAL_FILE = "data/clinical.tsv"       # samples in rows
 SAMPLE_COL = "sampleID"                   # sample ID column in the clinical file
 ER_COL = "ER_Status_nature2012"           # change if your file uses other names
